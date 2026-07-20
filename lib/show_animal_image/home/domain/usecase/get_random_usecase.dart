@@ -1,0 +1,2 @@
+
+class GetRandomUsecase extends {}
